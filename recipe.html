@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title id="page-title">Рецепт</title>
+  <meta name="description" content="Подробный рецепт" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="recipe-page">
+  <header class="site-header">
+    <a class="back" href="index.html">← ко всем рецептам</a>
+    <h1 id="recipe-title"></h1>
+    <p id="recipe-sub" class="tagline"></p>
+  </header>
+
+  <main class="recipe">
+    <figure class="hero">
+      <img id="recipe-image" alt="">
+      <figcaption id="recipe-caption"></figcaption>
+    </figure>
+
+    <section class="recipe-meta">
+      <div><strong>Время:</strong> <span id="time"></span></div>
+      <div><strong>Порции:</strong> <span id="servings"></span></div>
+      <div><strong>Калории:</strong> <span id="calories"></span></div>
+      <div id="labels" class="labels"></div>
+    </section>
+
+    <section>
+      <h2>Ингредиенты</h2>
+      <ul id="ingredients"></ul>
+    </section>
+
+    <section>
+      <h2>Шаги</h2>
+      <ol id="steps"></ol>
+    </section>
+
+    <section>
+      <h2>Пищевая ценность (на порцию)</h2>
+      <ul id="nutrition"></ul>
+    </section>
+
+    <section id="source-wrap" class="source-wrap" hidden>
+      <h3>Источник</h3>
+      <p id="source"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer small">
+    <p>© <span id="year"></span> EasyFit Recipes</p>
+  </footer>
+
+  <script src="assets/recipe.js" defer></script>
+</body>
+</html>

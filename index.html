@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EasyFit Recipes — Рецепты для разных целей</title>
+  <meta name="description" content="Коллекция удобных рецептов: безлактозные, безглютеновые, много углеводов, много белка, ПП и веганские." />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='48' x='6' font-size='48'%3E🍲%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site-header">
+    <h1>EasyFit Recipes</h1>
+    <p class="tagline">Рецепты без заморочек — фильтры по типам питания и целям</p>
+  </header>
+
+  <section class="controls">
+    <input id="search" type="search" placeholder="Поиск по названию или ингредиентам..." aria-label="Поиск" />
+    <div class="filters" role="group" aria-label="Фильтры">
+      <label><input type="checkbox" name="cat" value="безлактозные"> Безлактозные</label>
+      <label><input type="checkbox" name="cat" value="безглютеновые"> Безглютеновые</label>
+      <label><input type="checkbox" name="cat" value="много углеводов"> Много углеводов</label>
+      <label><input type="checkbox" name="cat" value="много белка"> Много белка</label>
+      <label><input type="checkbox" name="cat" value="ПП"> ПП</label>
+      <label><input type="checkbox" name="cat" value="веганские"> Веганские</label>
+    </div>
+    <div class="sort">
+      <label>Сортировка:
+        <select id="sort">
+          <option value="newest">Сначала новые</option>
+          <option value="oldest">Сначала старые</option>
+          <option value="time">По времени готовки</option>
+          <option value="calories">По калориям (возр.)</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <main id="grid" class="grid" aria-live="polite"></main>
+
+  <template id="card-template">
+    <article class="card">
+      <a class="card-link">
+        <img class="thumb" alt="">
+        <div class="card-body">
+          <h2 class="title"></h2>
+          <p class="meta"></p>
+          <div class="tags"></div>
+        </div>
+      </a>
+    </article>
+  </template>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> EasyFit Recipes. Добавляйте свои рецепты в файл <code>data/recipes.json</code> и картинки в папку <code>images</code>.</p>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
